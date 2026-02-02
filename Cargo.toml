@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "utils",
+    "projects/*",
+]
+resolver = "2" # Use the modern feature resolver
